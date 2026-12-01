@@ -9,14 +9,8 @@ from `docs/scripts/`. It does not import the 2D renderer classes.
 
 ## Run the page
 
-The site uses absolute `/l5r10/` links for the navbar. Serve `docs/` at that path:
-
-```bash
-mkdir -p /tmp/site && ln -sfn "$PWD/docs" /tmp/site/l5r10
-npx http-server /tmp/site -p 8080 -c-1
-```
-
-Then open <http://localhost:8080/l5r10/map/world_map_3d.html>.
+Start the local server as described in the [main README](../../README.md#run-the-site-locally).
+Then open <http://127.0.0.1:8000/l5r10/map/world_map_3d.html>.
 The page needs a network connection to load Babylon.js from the CDN.
 
 ## Babylon.js version

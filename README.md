@@ -1,6 +1,19 @@
 # l5r10
 Legends of the Five Rings 4.5 - 10th Century
 
+## Run the site locally
+
+Install Python 3, then run this command from the project folder:
+
+```powershell
+py tools\serve.py
+```
+
+On macOS or Linux, use `python3 tools/serve.py` instead. Open
+<http://127.0.0.1:8000/l5r10/> in your browser. Press Ctrl+C to stop the server.
+The navbar needs an internet connection to load jQuery.
+Do not open the HTML files directly: browsers block the navbar request on `file://`.
+
 ## Lint and format
 
 Install the tools one time:
