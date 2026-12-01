@@ -1,6 +1,7 @@
 # World map data grid migration
 
-Status: Writable and read-only models are implemented. Viewer and editor migration is deferred.
+Status: 1 of 11 PRs is complete. Writable and read-only models are implemented.
+The viewer and game-rule migrations are incomplete. Editor migration is a later phase.
 
 ## Goal
 
@@ -79,7 +80,7 @@ Do not change river flow, shorelines, cliffs, overlays, or labels during this da
 
 ### PR 1: Header composition
 
-Status: Implemented in the current worktree.
+Status: Complete.
 
 Acceptance:
 - Create [world-map-data-header.js](../docs/scripts/world/data/world-map-data-header.js) with the `MapHeader` constructor.
@@ -91,6 +92,8 @@ Acceptance:
 
 ### PR 2: Complete grid query information
 
+Status: Incomplete. `hasSavedTile` and saved river flag validation are missing.
+
 Acceptance:
 - Add `hasSavedTile(x, y)` to the data grid, with coordinate checks matching `get`.
 - Return false for unsaved and outside-map coordinates without changing default tile creation.
@@ -99,6 +102,8 @@ Acceptance:
 - Test sparse maps, corners, invalid coordinates, and flag conversion.
 
 ### PR 3: Viewer queries
+
+Status: Incomplete. The viewer still queries saved cells and resolves catalog values.
 
 Depends on PR 2.
 
@@ -112,6 +117,8 @@ Acceptance:
 
 ### PR 4: Typed travel boundaries
 
+Status: Incomplete. The travel validators still accept saved cells and clockwise neighbor arrays.
+
 Acceptance:
 - Add `validateTileTravelInput` and `validateTileTravelNeighborhood` in the travel rule helpers.
 - Accept tile POJOs and a 3x3 neighborhood with a required center and destination.
@@ -124,6 +131,8 @@ Acceptance:
 
 ### PR 5: Terrain checks
 
+Status: Incomplete. The terrain check still accepts saved cells and uses the raw validator.
+
 Depends on PR 4.
 
 Acceptance:
@@ -134,6 +143,8 @@ Acceptance:
 
 ### PR 6: Border checks
 
+Status: Incomplete. The border check still resolves numeric layer IDs from saved cells.
+
 Acceptance:
 - Migrate [border-skill-check.js](../docs/scripts/world/game-rules/border-skill-check.js) to current and destination POJOs.
 - Remove duplicate catalog resolution without changing border or continuous-road rules.
@@ -141,6 +152,8 @@ Acceptance:
 - Update its callers and [tests](../tests/world/game-rules/border-skill-check.test.mjs).
 
 ### PR 7: River crossings
+
+Status: Incomplete. River checks still use saved flags and clockwise neighbor arrays.
 
 Depends on PR 4.
 
@@ -152,6 +165,8 @@ Acceptance:
 
 ### PR 8: Cliff crossings
 
+Status: Incomplete. Cliff checks still use saved cells and the raw cliff helper.
+
 Depends on PR 4.
 
 Acceptance:
@@ -161,6 +176,8 @@ Acceptance:
 - Update its callers and [tests](../tests/world/game-rules/cliff-skill-check.test.mjs).
 
 ### PR 9: Pathing map access
+
+Status: Incomplete. Pathing still receives map-query callbacks instead of the data grid.
 
 Depends on PRs 3 and 4.
 
@@ -174,6 +191,8 @@ Acceptance:
 
 ### PR 10: Pathing neighbors
 
+Status: Incomplete. Pathing still builds its own neighbor offsets instead of using `getGrid9`.
+
 Depends on PR 9.
 
 Acceptance:
@@ -183,6 +202,8 @@ Acceptance:
 - Test exact paths and equal-cost tie-breaking, not only destination reachability.
 
 ### PR 11: Cleanup and integration
+
+Status: Incomplete. The consumer migrations and their integration checks remain.
 
 Depends on PRs 5 through 10.
 
