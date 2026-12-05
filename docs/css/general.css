@@ -100,6 +100,14 @@ td:hover {
     background-color: rgba(218, 165, 32, 0.1); /* Light gold on hover */
 }
 
+.truth-table .yes {
+    background-color: rgba(46, 125, 50, 0.22);
+}
+
+.truth-table .no {
+    background-color: rgba(198, 40, 40, 0.18);
+}
+
 tr:nth-child(even) {
     background-color: rgba(245, 245, 245, 0.5);
 }
