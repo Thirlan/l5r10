@@ -1,20 +1,32 @@
 {
   "name": "Shop rules",
-  "summary": "Placeholder rules. They change price and availability from the clan, settlement and settlement type. Tune the numbers here.",
-  "version": 1,
+  "summary": "Rules for price and availability. Clan item tables come from L5R Emerald Empire tables 6.2 to 6.9. A clan price of 0.1 means 10% more expensive. rarityRules use the commerce roll. Tune the numbers here.",
+  "version": 2,
   "zeniPerBu": 10,
   "zeniPerKoku": 50,
   "highQualityMultiplier": 3,
   "highQualityMinRank": 2,
   "sellRatio": 0.5,
+  "rarities": ["common", "average", "rare"],
+  "rarityRules": {
+    "averageAutoMinRank": 2,
+    "averageAutoSettlementTypes": ["merchant"],
+    "averageRollTn": 20,
+    "rareBoostSettlements": ["capital"],
+    "rareBoostSettlementTypes": ["merchant"],
+    "rareBoostRollTn": 15,
+    "rareRollTn": { "village": 30, "city": 25, "capital": 25 }
+  },
   "clans": [
     { "id": "crab", "name": "Crab" },
     { "id": "crane", "name": "Crane" },
     { "id": "dragon", "name": "Dragon" },
     { "id": "lion", "name": "Lion" },
+    { "id": "mantis", "name": "Mantis" },
     { "id": "phoenix", "name": "Phoenix" },
     { "id": "scorpion", "name": "Scorpion" },
-    { "id": "unicorn", "name": "Unicorn" }
+    { "id": "unicorn", "name": "Unicorn" },
+    { "id": "unaligned", "name": "Unaligned", "priceMultiplier": 1.1 }
   ],
   "settlements": [
     { "id": "village", "name": "Village", "rank": 1, "priceMultiplier": 1.2 },
@@ -24,33 +36,88 @@
   "settlementTypes": [
     { "id": "normal", "name": "Normal", "rank": 0, "priceMultiplier": 1, "sellRatio": 0.5 },
     { "id": "merchant", "name": "Merchant", "rank": 1, "priceMultiplier": 0.9, "sellRatio": 0.6 },
-    {
-      "id": "artisan",
-      "name": "Artisan",
-      "rank": 0,
-      "priceMultiplier": 1,
-      "sellRatio": 0.5,
-      "categoryMultipliers": {
-        "Clothing & Accessories": 0.8,
-        "Writing & Books": 0.8,
-        "Personal & Luxury": 0.8
-      }
-    },
-    {
-      "id": "smith",
-      "name": "Smith",
-      "rank": 0,
-      "priceMultiplier": 1,
-      "sellRatio": 0.5,
-      "categoryMultipliers": {
-        "Tools & Craft": 0.8,
-        "Containers & Storage": 0.9
-      }
-    }
+    { "id": "artisan", "name": "Artisan", "rank": 0, "priceMultiplier": 1, "sellRatio": 0.5, "lowerRarityTags": ["artisan"] },
+    { "id": "smith", "name": "Smith", "rank": 0, "priceMultiplier": 1, "sellRatio": 0.5, "lowerRarityTags": ["metal"] }
   ],
-  "clanCategoryMultipliers": {
-    "unicorn": { "Mounts & Transport": 0.8, "Travel & Shelter": 0.9 },
-    "crane": { "Personal & Luxury": 0.9, "Clothing & Accessories": 0.9 },
-    "crab": { "Tools & Craft": 0.9 }
+  "clanItems": {
+    "crab": {
+      "pot-iron": { "price": -0.2 },
+      "traveling-rations": { "price": 0.2 },
+      "perfume-poor": { "price": -0.2, "rarity": "rare" },
+      "perfume-fine": { "price": -0.2, "rarity": "rare" },
+      "tag:weapon": { "price": -0.2, "rarity": "common" },
+      "spices": { "price": 0.5, "rarity": "rare" },
+      "war-paint": { "price": 0, "rarity": "average" },
+      "cap-courtier": { "price": -0.2, "rarity": "rare" },
+      "fan-courtier": { "price": -0.2, "rarity": "rare" }
+    },
+    "crane": {
+      "books-scrolls": { "price": -0.1, "rarity": "average" },
+      "paper-cheap": { "price": 0, "rarity": "common" },
+      "paper-high": { "price": -0.1, "rarity": "average" },
+      "perfume-poor": { "price": 0.1, "rarity": "average" },
+      "perfume-fine": { "price": 0.2, "rarity": "average" },
+      "pillow-book": { "price": 0, "rarity": "common" },
+      "cloth-silk-bolt": { "price": -0.1, "rarity": "common" },
+      "small-painting": { "price": -0.3, "rarity": "average" },
+      "tea-set": { "price": -0.1, "rarity": "common" }
+    },
+    "dragon": {
+      "divination-kit": { "price": -0.3, "rarity": "common" },
+      "traveling-rations": { "price": 0.2, "rarity": "common" },
+      "pot-iron": { "price": -0.2, "rarity": "common" },
+      "netsuke": { "price": -0.2, "rarity": "average" },
+      "cloth-silk-bolt": { "price": 0.15, "rarity": "average" },
+      "tattoo-needles": { "price": -0.3, "rarity": "common" }
+    },
+    "lion": {
+      "tag:armor": { "price": -0.1, "rarity": "common" },
+      "tag:bow": { "price": -0.1, "rarity": "common" },
+      "tag:spear": { "price": -0.1, "rarity": "common" },
+      "tag:sword": { "price": -0.1, "rarity": "common" },
+      "brazier": { "price": -0.2, "rarity": "common" },
+      "pillow-book": { "price": -0.2, "rarity": "common" },
+      "war-paint": { "price": 0, "rarity": "average" }
+    },
+    "mantis": {
+      "finger-of-jade": { "price": 0.5, "rarity": "rare" },
+      "traveling-rations": { "price": 0.2, "rarity": "common" },
+      "pot-iron": { "price": 0.2, "rarity": "common" },
+      "netsuke": { "price": -0.2, "rarity": "average" },
+      "lucky-cricket": { "price": 0, "rarity": "common" },
+      "perfume-poor": { "price": 0.2, "rarity": "average" },
+      "perfume-fine": { "price": 0.2, "rarity": "average" },
+      "spices": { "price": -0.3, "rarity": "common" }
+    },
+    "phoenix": {
+      "tag:armor": { "price": 0.2, "rarity": "rare" },
+      "tag:bow": { "price": 0.2, "rarity": "rare" },
+      "tag:spear": { "price": 0.2, "rarity": "rare" },
+      "tag:sword": { "price": 0.2, "rarity": "rare" },
+      "paper-fine": { "price": -0.3, "rarity": "common" },
+      "books-scrolls": { "price": 0, "rarity": "average" },
+      "medicine-kit": { "price": -0.3, "rarity": "common" },
+      "parchment-charcoal": { "price": -0.3, "rarity": "common" },
+      "pillow-book": { "price": 0, "rarity": "common" },
+      "small-painting": { "price": -0.2, "rarity": "average" },
+      "tea-set": { "price": -0.2, "rarity": "common" }
+    },
+    "scorpion": {
+      "dice-cup": { "price": -0.4, "rarity": "common" },
+      "finger-of-jade": { "price": -0.1, "rarity": "rare" },
+      "traveling-rations": { "price": -0.3, "rarity": "common" },
+      "netsuke": { "price": -0.1, "rarity": "average" },
+      "mask": { "price": 0, "rarity": "common" },
+      "pillow-book": { "price": 0, "rarity": "common" }
+    },
+    "unicorn": {
+      "books-scrolls": { "price": 0.2, "rarity": "rare" },
+      "finger-of-jade": { "price": -0.1, "rarity": "rare" },
+      "perfume-poor": { "price": 0, "rarity": "rare" },
+      "perfume-fine": { "price": 0, "rarity": "rare" },
+      "tent-chomchog": { "price": 0, "rarity": "average" },
+      "tent-yurt": { "price": 0, "rarity": "average" },
+      "war-paint": { "price": 0, "rarity": "average" }
+    }
   }
 }

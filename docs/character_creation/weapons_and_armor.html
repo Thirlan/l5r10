@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Equipment</title>
+    <title>Weapons and Armor</title>
     <link rel="stylesheet" href="../css/navbar.css" />
     <link rel="stylesheet" href="../css/general.css" />
   </head>
@@ -13,69 +13,7 @@
     </header>
 
     <main>
-      <h1>Equipment</h1>
-
-      <h2>Money</h2>
-      <h3>Currency</h3>
-      <p>Currency in Rokugan is measured in koku, with 1 koku being roughly equivalent to the amount of rice needed to feed one person for a year. Over time however this unit of measurement has diverged due to inflation and regional differences.</p>
-      <p>As it stands to today the currency is composed of the following:</p>
-      <ul>
-        <li>1 koku</li>
-        <li>5 bu = 1 koku</li>
-        <li>10 zeni = 1 bu</li>
-      </ul>
-      <h3>Monthly stipends</h3>
-      <p>Every month, a Samurai's faction will provide them with more money. Ronin, monks, and similarly resourceless characters do not receive this benefit. The formula is:</p>
-      <p><i>School starting money x Status / 6, rounded down</i></p>
-      <p>Example: Doji Haru's Doji Courtier school provides him with 10 starting Koku. He is still a common Samurai with status 1 and as such receives: 1 koku, 3 bu, 3 Zeni</p>
-      <p>To receive this stipend, a Samurai must present themselves to their designated clan official in a given village, town or city. It is possible for a given location to have no such individual, requiring the samurai to travel to the nearest location where one is available.</p>
-
-      <h3>Monthly stipends Calculator</h3>
-      <div class="stipend-calculator">
-        <form id="stipend-form">
-          <fieldset>
-            <legend>School</legend>
-            <div class="stipend-calculator__row">
-              <label for="clan">Clan:</label>
-              <select id="clan" required>
-                <option value="">Select a clan</option>
-              </select>
-              <label for="school">School:</label>
-              <select id="school" required disabled>
-                <option value="">Select a clan first</option>
-              </select>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>School Income</legend>
-            <div class="stipend-calculator__row">
-              <label>Koku: <input type="number" id="incomeKoku" value="0" min="0" step="1" /></label>
-              <label>Bu: <input type="number" id="incomeBu" value="0" min="0" max="4" step="1" /></label>
-              <label>Zeni: <input type="number" id="incomeZeni" value="0" min="0" max="9" step="1" /></label>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>Status</legend>
-            <div class="stipend-calculator__row">
-              <label>Status: <input type="number" id="status" value="1" min="1" step="1" /></label>
-            </div>
-          </fieldset>
-
-          <button type="submit">Calculate Monthly Stipend</button>
-        </form>
-
-        <div id="result" class="stipend-calculator__result" hidden>
-          <h4>Monthly Stipend:</h4>
-          <p class="stipend-calculator__total">
-            <strong><span id="resultKoku">0</span> Koku, <span id="resultBu">0</span> Bu, <span id="resultZeni">0</span> Zeni</strong>
-          </p>
-        </div>
-      </div>
-
-      <script src="../scripts/currency.js"></script>
-      <script src="../scripts/stipend-calculator.js"></script>
+      <h1>Weapons and Armor</h1>
 
       <h2>Armor</h2>
       <table>
@@ -85,7 +23,6 @@
             <th>Name</th>
             <th>Armor</th>
             <th>Damage Reduction</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -93,7 +30,6 @@
             <td>Ashigaru</td>
             <td>+3</td>
             <td>1</td>
-            <td>5 koku</td>
             <td></td>
           </tr>
           <tr>
@@ -101,7 +37,6 @@
             <td>Light</td>
             <td>+5</td>
             <td>3</td>
-            <td>25 koku</td>
             <td>
               <ul>
                 <li>
@@ -121,7 +56,6 @@
             <td>Heavy</td>
             <td>+10</td>
             <td>5</td>
-            <td>40 koku</td>
             <td>
               <ul>
                 <li>
@@ -140,7 +74,6 @@
             <td>Riding</td>
             <td>+4, +12 armor while on horseback</td>
             <td>4</td>
-            <td>55 koku</td>
             <td>
               <ul>
                 <li>Counts as Heavy Armor</li>
@@ -249,7 +182,6 @@
             <th>Minimum Strength</th>
             <th>Range</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -260,7 +192,6 @@
             <td>1</td>
             <td>Medium</td>
             <td>-</td>
-            <td>6 koku</td>
             <td>Counts as small size when unstrung.</td>
           </tr>
           <tr>
@@ -271,7 +202,6 @@
             <td>3</td>
             <td>Long</td>
             <td>-</td>
-            <td>25 koku</td>
             <td></td>
           </tr>
 
@@ -283,7 +213,6 @@
             <td>1</td>
             <td>Short</td>
             <td>Ninja</td>
-            <td>8 zeni</td>
             <td>
               <ul>
                 <li>See darts below.</li>
@@ -303,14 +232,12 @@
             <th>Image</th>
             <th>Name</th>
             <th>Damage</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
             <td></td>
             <td>Armor Piercing</td>
             <td>1k1</td>
-            <td>2bu</td>
             <td>
               <ul>
                 <li>Ignores Armor bonuses.</li>
@@ -322,7 +249,6 @@
             <td><img class="medium_icon" src="../img/equipment/flesh_cutter.jpg" alt="Flesh Cutter" /></td>
             <td>Flesh Cutter</td>
             <td>2k3</td>
-            <td>5bu</td>
             <td>
               <ul>
                 <li>-5 TR to attack rolls against targets with armor.</li>
@@ -334,14 +260,12 @@
             <td><img class="medium_icon" src="../img/equipment/whistling_bulb.jpg" alt="Humming Bulb" /></td>
             <td>Humming Bulb</td>
             <td>0k1</td>
-            <td>5 bu</td>
             <td>Makes a loud whistling sound</td>
           </tr>
           <tr>
             <td></td>
             <td>Rope Cutter</td>
             <td>1k1</td>
-            <td>3 bu</td>
             <td>
               <ul>
                 <li>+5 TR to attack rolls for Called shots against inanimate objects.</li>
@@ -353,14 +277,12 @@
             <td></td>
             <td>Willow Leaf</td>
             <td>2k2</td>
-            <td>1 bu</td>
             <td>None</td>
           </tr>
           <tr>
             <td></td>
             <td>Poison Darts</td>
             <td>1</td>
-            <td>1 bu</td>
             <td>
               <ul>
                 <li>Must have poison applied to darts to cause damage.</li>
@@ -380,7 +302,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Range</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -389,7 +310,6 @@
             <td>Small</td>
             <td>0k1</td>
             <td>Very Short</td>
-            <td>0</td>
             <td>Weapon of last resort or used to create a distraction/noise from a distance.</td>
           </tr>
         </tbody>
@@ -406,7 +326,6 @@
             <th>Damage</th>
             <th>Range</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -416,13 +335,11 @@
             <td>1k1</td>
             <td>Very Short</td>
             <td></td>
-            <td>1 koku</td>
             <td></td>
           </tr>
           <tr>
             <td><img class="medium_icon" src="../img/equipment/tanto.jpg" alt="Aiguchi &amp; Tanto" /></td>
             <td>Aiguchi / Tanto / Kunai</td>
-            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -437,7 +354,6 @@
             <td></td>
             <td>Peasant</td>
             <td></td>
-            <td></td>
           </tr>
           <tr>
             <td><img class="medium_icon" src="../img/equipment/shuriken.jpg" alt="Shuriken" /></td>
@@ -446,7 +362,6 @@
             <td></td>
             <td>Short</td>
             <td>Ninja</td>
-            <td>2 bu</td>
             <td>
               <ul>
                 <li>Can only be thrown</li>
@@ -466,7 +381,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -475,12 +389,6 @@
             <td>Medium</td>
             <td>3k2</td>
             <td>Samurai</td>
-            <td>
-              <ul>
-                <li>Cannot be bought</li>
-                <li>25 koku</li>
-              </ul>
-            </td>
             <td>
               <ul>
                 <li>
@@ -498,7 +406,6 @@
             <td>Large</td>
             <td>3k3</td>
             <td>-</td>
-            <td>30 koku</td>
             <td></td>
           </tr>
           <tr>
@@ -507,7 +414,6 @@
             <td>Medium</td>
             <td>3k2</td>
             <td>-</td>
-            <td>20 koku</td>
             <td>
               Spend 1 void: +1k1 to damage rating for the turn. Requirement:
               <ul>
@@ -522,7 +428,6 @@
             <td>Medium</td>
             <td>2k2</td>
             <td>Samurai</td>
-            <td>15 koku</td>
             <td>
               <ul>
                 <li>You may draw a wakizashi as part of the same action as a katana.</li>
@@ -556,7 +461,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -565,7 +469,6 @@
             <td>Large</td>
             <td>1k2</td>
             <td>-</td>
-            <td>5 koku</td>
             <td></td>
           </tr>
         </tbody>
@@ -585,7 +488,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -594,7 +496,6 @@
             <td>Large</td>
             <td>0k4</td>
             <td></td>
-            <td>15 koku</td>
             <td></td>
           </tr>
           <tr>
@@ -604,12 +505,10 @@
             <td></td>
             <td></td>
             <td></td>
-            <td></td>
           </tr>
           <tr>
             <td><img class="medium_icon" src="../img/equipment/tetsubo.jpg" alt="Tetsubo" /></td>
             <td>Tetsubo</td>
-            <td></td>
             <td></td>
             <td></td>
             <td></td>
@@ -632,7 +531,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -641,7 +539,6 @@
             <td>Large</td>
             <td>3k3</td>
             <td>Samurai</td>
-            <td>10 koku</td>
             <td></td>
           </tr>
           <tr>
@@ -650,7 +547,6 @@
             <td>Large</td>
             <td>0k2</td>
             <td>-</td>
-            <td>6 koku</td>
             <td>Can be used to initiate a grapple.</td>
           </tr>
           <tr>
@@ -659,7 +555,6 @@
             <td>Large</td>
             <td>1k2</td>
             <td>-</td>
-            <td>20 koku</td>
             <td>
               <ul>
                 <li>while charging on horseback: 3k4 damage rating</li>
@@ -673,7 +568,6 @@
             <td>Large</td>
             <td>2k2</td>
             <td>-</td>
-            <td>5 koku</td>
             <td>
               Can be thrown:
               <ul>
@@ -700,7 +594,6 @@
             <th>Size</th>
             <th>Damage</th>
             <th>Keywords</th>
-            <th>Cost</th>
             <th>Special</th>
           </tr>
           <tr>
@@ -709,7 +602,6 @@
             <td>Large</td>
             <td>1k2</td>
             <td>-</td>
-            <td>3 bu</td>
             <td></td>
           </tr>
           <tr>
@@ -718,7 +610,6 @@
             <td>Small</td>
             <td>0k2</td>
             <td>-</td>
-            <td>2 bu</td>
             <td></td>
           </tr>
           <tr>
@@ -727,7 +618,6 @@
             <td>Medium</td>
             <td>0k2</td>
             <td>-</td>
-            <td>20 koku</td>
             <td></td>
           </tr>
           <tr>
@@ -736,7 +626,6 @@
             <td>Small</td>
             <td>0k2</td>
             <td>Peasant</td>
-            <td>2 bu</td>
             <td></td>
           </tr>
           <tr>
@@ -745,7 +634,6 @@
             <td>small</td>
             <td>0k2</td>
             <td>Peasant</td>
-            <td>2 bu</td>
             <td></td>
           </tr>
           <tr>
@@ -754,7 +642,6 @@
             <td>Medium</td>
             <td>0k2</td>
             <td></td>
-            <td>1 koku</td>
             <td></td>
           </tr>
         </tbody>
