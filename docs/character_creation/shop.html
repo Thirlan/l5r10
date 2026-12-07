@@ -24,6 +24,8 @@
           <select id="shop-settlement"></select>
           <label for="shop-settlement-type">Settlement type</label>
           <select id="shop-settlement-type"></select>
+          <label for="shop-commerce-roll">Commerce roll</label>
+          <input type="number" id="shop-commerce-roll" value="0" min="0" step="1" />
         </fieldset>
 
         <fieldset>
@@ -45,11 +47,12 @@
 
         <table id="shop-table">
           <caption>
-            Items. Grey items are not for sale here.
+            Items. Grey items are not for sale here. Yellow items are for sale because of your commerce roll. Red prices are more expensive and green prices are cheaper because of the clan.
           </caption>
           <thead>
             <tr>
               <th scope="col">Item</th>
+              <th scope="col">Rarity</th>
               <th scope="col">Koku</th>
               <th scope="col">Bu</th>
               <th scope="col">Zeni</th>

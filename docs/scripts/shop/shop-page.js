@@ -1,4 +1,4 @@
-import { fromZeni, getUnitPrice, isAvailable, priceSellList, toZeni } from "./shop-logic.js";
+import { fromZeni, getClanPriceMultiplier, getRarity, getRarityAccess, getUnitPrice, isAvailable, priceSellList, toZeni } from "./shop-logic.js";
 
 const ITEMS_URL = "../data/shop-items.json";
 const RULES_URL = "../data/shop-rules.json";
@@ -35,6 +35,7 @@ function readContext() {
     clan: document.querySelector("#shop-clan").value,
     settlement: document.querySelector("#shop-settlement").value,
     settlementType: document.querySelector("#shop-settlement-type").value,
+    commerceRoll: Math.max(0, Number(document.querySelector("#shop-commerce-roll").value) || 0),
   };
 }
 
@@ -52,6 +53,8 @@ function buildRow(item) {
   const nameCell = createCell(item.name);
   row.append(nameCell);
 
+  const rarityCell = createCell("");
+  row.append(rarityCell);
   const priceCells = ["koku", "bu", "zeni"].map(() => createCell(""));
   row.append(...priceCells);
   const noteCell = createCell("");
@@ -75,7 +78,7 @@ function buildRow(item) {
   qualityCell.append(quality);
 
   row.append(quantityCell, qualityCell);
-  rowsById.set(item.id, { item, row, priceCells, noteCell, quantity, quality });
+  rowsById.set(item.id, { item, row, rarityCell, priceCells, noteCell, quantity, quality });
   return row;
 }
 
@@ -84,7 +87,7 @@ function renderTable() {
   catalog.categories.forEach((category) => {
     const headingRow = document.createElement("tr");
     const heading = document.createElement("th");
-    heading.colSpan = 7;
+    heading.colSpan = 8;
     heading.scope = "colgroup";
     heading.textContent = category;
     headingRow.append(heading);
@@ -93,7 +96,7 @@ function renderTable() {
   });
 }
 
-function describeNote(item, context) {
+function describeNote(item, context, access) {
   const parts = [];
   if (item.zeniMax) {
     const top = getUnitPrice({ ...item, zeni: item.zeniMax }, context, rules, false);
@@ -101,6 +104,9 @@ function describeNote(item, context) {
   }
   if (item.note) {
     parts.push(item.note);
+  }
+  if (!access.automatic) {
+    parts.push(access.available ? `for sale with commerce roll ${context.commerceRoll} (TN ${access.tn})` : `needs commerce roll TN ${access.tn}`);
   }
   return parts.join("; ");
 }
@@ -113,9 +119,13 @@ function refresh() {
   rowsById.forEach((entry) => {
     const available = isAvailable(entry.item, context, rules, false);
     const qualityAvailable = isAvailable(entry.item, context, rules, true);
+    const rarity = getRarity(entry.item, context, rules);
+    const access = getRarityAccess(rarity, context, rules);
+    entry.rarityCell.textContent = rarity;
 
     // Availability
     entry.row.classList.toggle("unavailable", !available);
+    entry.row.classList.toggle("roll-unlocked", available && !access.automatic);
     entry.quantity.disabled = !available;
     entry.quality.disabled = !qualityAvailable;
     if (!available) {
@@ -128,10 +138,13 @@ function refresh() {
     // Prices
     const unitZeni = getUnitPrice(entry.item, context, rules, entry.quality.checked);
     const { koku, bu, zeni } = fromZeni(unitZeni, rules);
-    [koku, bu, zeni].forEach((value, index) => {
-      entry.priceCells[index].textContent = String(value);
+    const clanChange = getClanPriceMultiplier(entry.item, context, rules);
+    entry.priceCells.forEach((cell, index) => {
+      cell.textContent = String([koku, bu, zeni][index]);
+      cell.classList.toggle("price-up", clanChange > 1);
+      cell.classList.toggle("price-down", clanChange < 1);
     });
-    entry.noteCell.textContent = describeNote(entry.item, context);
+    entry.noteCell.textContent = describeNote(entry.item, context, access);
 
     // Totals
     const count = Math.max(0, Math.floor(Number(entry.quantity.value) || 0));

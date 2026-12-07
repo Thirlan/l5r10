@@ -40,6 +40,20 @@
   background: #eee;
 }
 
+#shop-table tr.roll-unlocked {
+  background: #fff6d6;
+}
+
+#shop-table td.price-up {
+  color: #b00020;
+  font-weight: bold;
+}
+
+#shop-table td.price-down {
+  color: #1b7f2a;
+  font-weight: bold;
+}
+
 #shop-purchase-list,
 #shop-sell-input {
   width: 100%;
