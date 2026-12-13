@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spellcasting</title>
+    <link rel="stylesheet" href="../css/navbar.css" />
+    <link rel="stylesheet" href="../css/general.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar"></nav>
+    </header>
+
+    <main>
+      <h1>Spellcasting</h1>
+
+      <h2>Introduction</h2>
+      <p>Rokugani spells are actually prayers and invocations to the kami, spoken in a mystical tongue which the kami can understand. All shugenja study this speech as part of their schooling. These prayers are complex, and most shugenja must read them from scrolls in order to cast them properly. This is why shugenja normally must have their spell-scroll in hand while they cast, so that they can read off the prayers correctly. A skilled shugenja, however can memorize the incantations by spending a number of Experience Points equal to the Mastery Level of the spell. This allows them to cast without a scroll. Because the kami must hear the prayers, spells are normally spoken aloud. It is possible to conceal a spell, however, by muttering the prayers under one's breath, using the Stealth Skill.</p>
+
+      <h2>Spell Casting Rolls &amp; Spell Target Numbers</h2>
+      <p>The Spell Casting Roll is a unique roll used by shugenja to entreat the kami and cast a spell. When casting a spell, a shugenja rolls a number of dice equal to his rank in the relevant Ring plus his Shugenja School Rank, and keeps a number of dice equal to his Ring. The result is compared to the spell's TN, which is equal to 5 plus (5x the spell's Mastery Level).</p>
+      <p>A shugenja may cast only a finite number of spells per day. A shugenja character has "spell slots" equal to his Ring in question. For example, a shugenja with Fire 3 can only cast up to 3 Fire spells per day. All shugenja have bonus spell slots equal to their Void Ring, however, and these can be used to cast additional spells in any element of their choice. If the shugenja described above had Fire 3 and Void 2, for example, he could theoretically cast up to 5 Fire spells in one day if he used both of his bonus spell slots to cast additional Fire spells.</p>
+      <p>A shugenja who fails a Spell Casting Roll is still considered to have used up the appropriate spell slot, as the kami are angered by his failure. However, a shugenja who succeeds in the Spell Casting Roll but then is interrupted before the spell is completed does not lose a spell slot.</p>
+
+      <h2>Actions &amp; Casting Time</h2>
+      <p>A spell requires a number of Complex Actions equal to its Mastery Level to cast. The first of these is spent when the caster successfully makes the Spell Casting Roll against the normal TN, which is equal to 5 plus the spell's Master Level x 5. Each round thereafter, the shugenja must spend a Complex Action to continue the spell. For example, a spell of Mastery Level 3 would require three Complex Actions to complete. A shugenja casting such a spell would make his Spell Casting Roll in the first round, expend another Complex Action the second round to maintain the casting process, and complete the spell in the third round with a third and final Complex Action. A spell takes effect immediately upon the completion of the last Complex Action required o cast it, unless otherwise specified in the spell description.</p>
+      <p>A character may reduce the number of Complex Actions required to cast a spell by one for every Raise made specifically for that purpose on the Spell Casting Roll. However, this cannot reduce the casting time to less than one Complex Action.</p>
+      <p>Characters who are attempting to complete a spell can be interrupted if they suffer damage or are significantly distracted during the casting process. A shugenja who is interrupted must succeed at a Willpower Trait Roll (TN 10) to overcome the distraction. If the shugenja suffers damage, the TN for the Willpower roll is 5 plus the amount of damage suffered. A spell that is disrupted in this manner cannot be completed, but the shugenja does not lose a spell slot.</p>
+
+      <h2>Affinities &amp; Deficiencies</h2>
+      <p>Virtually all shugenja Schools ahve an Affinity for one element and a Deficiency for another. Most often, Affinities and Deficiencies are of opposing elements (Air and Eart are opposed, as are Fire and Water; Void has no opposing element). This represents both the ritualized teachings of the Great Clans and the inherently oppositional nature of the elements. A shugenja with an Affinity for an element casts spells of that element as if his Shugenja School Rank were one higher. Conversely, a shugenja Deficient in an element casts spells of that element as if his Shugenja School Rank were one lower. If this reduces the shugenja's effective School Rank to zero, he cannot cast spells of that element.</p>
+
+      <h2>Spell Descriptions</h2>
+      <p>The descriptions of individual spells contain the following information:</p>
+      <ul>
+        <li><b>Ring/Mastery:</b> This indicates the Ring and Mastery Level of the spell. The Ring determines the spell slot used. Mastery Level determines the difficulty. A shugenja cannot cast spells with a Mastery Level higher than his School Rank. Spell keywords appear in parentheses after the Ring/Mastery.</li>
+        <li><b>Casting Time:</b> Can vary from spell to spell, but a rule of thumb is one Complex Action per Mastery Level.</li>
+        <li><b>Range:</b> This indicates the maximum distance the spell can reach. <i>Personal</i> means the spell starts from the caster and affects an area listed under Area of Effect.</li>
+        <li><b>Area of Effect:</b> This describes either the area that the effect covers or the target of the spell (if it specifically targets something). The notation <i>Self</i> indicates that the effect is limited to the caster.</li>
+        <li><b>Duration:</b> This describes how long the spell lasts, either in rounds or by a specific time interval. <i>Instantaneous</i> indicates the spell's effect has no duration and is instantaneous. Unless otherwise stated, a spell with duration that causes ongoing effects are assumed to end once the spell is over.</li>
+        <li><b>Raises:</b> Each spell lists ways to enhance its effect with a successful Raise. Each listed increment requires one Raise unless otherwise specified.</li>
+        <li><b>Flavor:</b> This gives the spell's descriptive or narrative details.</li>
+        <li><b>Effect:</b> This lists the spell's mechanical effects.</li>
+      </ul>
+
+      <h2>General Spell Effects</h2>
+      <p>Below are general spell keywords that mechnically describe how a spell functions.</p>
+      <table>
+        <tbody>
+          <tr>
+            <th>Keyword</th>
+            <th>Effect</th>
+          </tr>
+          <tr>
+            <td id="line-of-sight">Line of Sight</td>
+            <td>
+              <ul>
+                <li>The target must be visible for the spell to target them.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td id="direct-ranged-attack">Direct Ranged Attack</td>
+            <td>
+              <ul>
+                <li>A straight line is drawn from the caster to the target and the first friend or foe in the path is hit and affected.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td id="homing-ranged-attack">Homing Ranged Attack</td>
+            <td>
+              <ul>
+                <li>The ranged attack is not affected by friend or foes that may be hit as it travels from the caster to the target.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td id="shadowland-tained">Shadowland Tainted</td>
+            <td>
+              <ul>
+                <li>The target has 1 or more ranks of Shadowland Taint for the effect to work. Otherwise the spell has no effect and does not reveal if they have the Shadowland Taint.</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Prematurely end a spell</h2>
+      <p>The caster may during their turn, as part of a free action, choose to end a spell before its duration expires. Doing so immediately terminates the spell's effects. This can be useful if the caster needs to redirect their focus or avoid unintended consequences of the spell's ongoing effects.</p>
+
+      <h2>Universal Spells</h2>
+      <h3>Sense</h3>
+      <table>
+        <tbody>
+          <tr>
+            <td>Ring/Mastery</td>
+            <td>All 1</td>
+          </tr>
+          <tr>
+            <td>Casting Time</td>
+            <td>1 Complex Action</td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>Personal</td>
+          </tr>
+          <tr>
+            <td>Area of Effect</td>
+            <td>10t / 50' / 15.2m radius from caster</td>
+          </tr>
+          <tr>
+            <td>Duration</td>
+            <td>Instantaneous</td>
+          </tr>
+          <tr>
+            <td>Raises</td>
+            <td>
+              <ul>
+                <li>1 Raise: Range (+2t / 10' / 3.0m)</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>Flavor</td>
+            <td>The Caster attunes themselves with a specific element, allowing them to feel the ebb and flow of the Kami.</td>
+          </tr>
+          <tr>
+            <td>Effect</td>
+            <td>This spell can be cast in any of the four standard elements. It allows the caster to sense the presence, quantity, and rough location of elemental spirits (not the evil spirits known as kansen) of that element within the range of the spell. This is most frequently applied when looking for spirits with which to Commune, but can also be useful as a crude, basic location device. For example, a caster lost in the wilderness could cast Sense (Water) in hopes of locating a source of drinking water.</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Commune</h3>
+      <table>
+        <tbody>
+          <tr>
+            <td>Ring/Mastery</td>
+            <td>All 1</td>
+          </tr>
+          <tr>
+            <td>Casting Time</td>
+            <td>1 Complex Action</td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>4t / 20' / 6.1m</td>
+          </tr>
+          <tr>
+            <td>Area of Effect</td>
+            <td>Self</td>
+          </tr>
+          <tr>
+            <td>Duration</td>
+            <td>Concentration</td>
+          </tr>
+          <tr>
+            <td>Raises</td>
+            <td>
+              <ul>
+                <li>1 Raise: Additional Question</li>
+                <li>1 Raise: Additional Clarity</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>Flavor</td>
+            <td>?</td>
+          </tr>
+          <tr>
+            <td>Effect</td>
+            <td>
+              <p>This spell may be cast using any element except Void. It allows the caster to commune with a nearby elemental kami, asking it a number of questions that it will answer honestly to the best of its ability. Typically, the spell calls upon the most active and energetic spirit of the chosen element within the area. If all nearby spirits are quiescent, the GM may require the caster to call 1 or 2 Raises to “wake” a spirit sufficiently for it to respond.</p>
+              <p>A spirit contacted with Commune answers two questions. Elemental kami do not perceive the world as mortals do, and without Raises for clarity their responses can be confusing, enigmatic, or incomplete.</p>
+              <p>Kami do not forget events they have witnessed, and a shugenja may theoretically ask about occurrences from many years ago. However, spirits do not experience time in the same way as mortals, so questions concerning distant events often require Raises in order to properly convey the caster's intent.</p>
+              <p>It is widely understood that elemental kami do not recognize individual people, only bloodlines. As a result, asking a spirit to identify a specific person is extremely difficult unless the individual's lineage is relevant to the question.</p>
+              <p>Elemental kami also do not speak Rokugani; shugenja must instead communicate using the spirits' own elemental modes of understanding. Consequently, their answers rarely resemble normal conversation and often take forms characteristic of the element invoked.</p>
+              <p>Spirits can sometimes reveal that a person is currently under the effects of a recently cast shugenja spell. However, they cannot identify the influence of maho or long-term supernatural effects such as Advantages or Disadvantages. In courtly settings this limitation is well known. Courts may keep a shugenja available to discreetly determine whether someone is using magic to enhance their performance in negotiations or contests. If magical interference is suspected, a polite excuse for delay is often arranged so that the spell's duration expires. Interpreting a spirit's description of a spell may require a Spellcraft roll.</p>
+              <p>The information a spirit can convey varies according to its element:</p>
+              <ul>
+                <li><b>Air Kami</b> are playful and easily distracted. They often communicate through emotions, riddles, and jokes rather than direct statements. Because they focus more on feelings than facts, and enjoy teasing those who speak with them, communing with an Air spirit can be frustrating.</li>
+                <li><b>Earth Kami</b> are direct and literal. Their answers tend to be blunt and factual, but they are frequently uninterested in mortal concerns and have little understanding of human emotion. They often focus on obscure details such as the color of clothing or the weight of a horse.</li>
+                <li><b>Fire Kami</b> are temperamental and easily angered, especially if summoned without proper respect. They often appreciate offerings of something to burn. If properly appeased, however, Fire spirits tend to provide the clearest and most accurate information.</li>
+                <li><b>Water Kami</b> communicate through silent visual images. This can be extremely useful when investigating past events, but because such visions cannot convey scent, sound, or emotion, the information provided may sometimes be incomplete or misleading</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Summon</h3>
+      <table>
+        <tbody>
+          <tr>
+            <td>Ring/Mastery</td>
+            <td>All 1</td>
+          </tr>
+          <tr>
+            <td>Casting Time</td>
+            <td>1 Complex Action</td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>6t / 30' / 9.1m</td>
+          </tr>
+          <tr>
+            <td>Area of Effect</td>
+            <td>1 cubic foot of summoned material</td>
+          </tr>
+          <tr>
+            <td>Duration</td>
+            <td>Permanent</td>
+          </tr>
+          <tr>
+            <td>Raises</td>
+            <td>
+              <ul>
+                <li>1 Raise: Range (+2t / 10' / 3.0m)</li>
+                <li>1 Raise: quantity (+1 cubic foot)</li>
+                <li>1-4 Raises: composition of material as outlined below</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td>Flavor</td>
+            <td>?</td>
+          </tr>
+          <tr>
+            <td>Effect</td>
+            <td>
+              <p>This spell can be cast in any of the four standard elements. It allows the caster to summon a modest quantity (one cubic foot) of the chosen element. The summoned matter appears (usually in a rough ball shape) in any open space within the spell's range. This cannot place the summoned material inside another physical object or living creature. The summoned element will behave in a normal mundane matter - earth falls to the ground, water soaks anything it lands on, air blows away, and fire winks out unless there is something present for it to burn. In general it is impossible to use this spell effectively in combat, although clever shugenja may find a few modest combat uses, such as Summon (Fire) to ignite a foe soaked in cooking oil. More commonly, the spell's value is in simpler functions, such as summoning Water while in a desert, or summoning Fire to light a campfire without flint and tinder.</p>
+              <p>Raises may be used with this spell to summon a more specific type of the appropriate element, such as wood or iron with Earth, or tea with Water. The GM should choose how many Raises (generally anywhere from 1 to 4) this requires. However, these Raises cannot be used to create rare/precious materials (such as gold) or spiritually powerful substances (such as jade or crystal).</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <footer>
+      <p>Legend of the Five Rings - 10th Century</p>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+      $(function () {
+        $("nav").load("/l5r10/navbar.html");
+      });
+    </script>
+  </body>
+</html>
