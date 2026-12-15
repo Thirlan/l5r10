@@ -56,7 +56,7 @@
       <p>Armor also provides a flat <strong>Damage Reduction</strong> that is subtracted from the total damage of every attack that hits.</p>
 
       <h2 id="stances">Stances</h2>
-      <p>A character begins combat in <strong>Attack Stance</strong> and may change Stance once per Turn as a Free Action at the start of their Turn.</p>
+      <p>A character begins combat in <strong>Attack Stance</strong> and may change Stance at the start of their Turn.</p>
       <h3>Attack Stance</h3>
       <p>The default, balanced posture. No bonuses and no penalties. A character in Attack Stance acts normally.</p>
       <h3>Full Attack Stance</h3>
@@ -68,134 +68,75 @@
       <h2 id="actions">Actions</h2>
       <p>On their Turn a character may take <strong>one Complex Action</strong> <em>or</em> <strong>two Simple Actions</strong>, plus one Free Action. Below is a table that indicates what each of these Actions can do. For actions involving mounts, see <a href="../rules/mounts.html">Mounts.</a></p>
 
-      <h3>Free Actions</h3>
+      <h3>Example Actions</h3>
       <table>
         <thead>
           <tr>
-            <th>Example</th>
-            <th>Notes</th>
+            <th>Free</th>
+            <th>Simple</th>
+            <th>Complex</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td>Move action</td>
-            <td>Take a move action, see <a href="./movement.html#move-action">Move Action</a>.</td>
-          </tr>
-          <tr>
-            <td>Change Stance</td>
-            <td>Once per Turn, at the start of the Turn.</td>
+            <td><a href="./movement.html#move-action">Move Action</a></td>
+            <td><a href="./movement.html#move-action">Move Action</a></td>
+            <td><a href="./movement.html#move-action">Move Action</a></td>
           </tr>
           <tr>
             <td>Speak (1 to 5 words)</td>
-            <td>Brief communication, such as a short command.</td>
+            <td>Speak (6 to 10 words)</td>
+            <td>Speak (11 or more words)</td>
+          </tr>
+          <tr>
+            <td>Pull out a spell scroll</td>
+            <td>Put away a spell scroll</td>
+            <td>Cast a Spell</td>
           </tr>
           <tr>
             <td>Draw or sheathe (small weapon)</td>
-            <td>Draw or put away a small weapon.</td>
+            <td>Draw or sheathe (medium or large weapon)</td>
+            <td></td>
           </tr>
           <tr>
-            <td>Ready Item</td>
-            <td>Ready any item carried at the belt.</td>
+            <td>Go <a href="conditional_effects.html#prone">Prone</a></td>
+            <td>Standup from <a href="conditional_effects.html#prone">Prone</a></td>
+            <td></td>
           </tr>
           <tr>
             <td>Drop an item</td>
-            <td>Letting go of a weapon, scroll, or torch.</td>
+            <td>Pick up an item</td>
+            <td></td>
           </tr>
           <tr>
-            <td>Activate a Free Action ability</td>
-            <td>School Techniques and Advantages that are labelled Free Action.</td>
+            <td></td>
+            <td>Guard someone with <a href="#stance-guard">Guard Stance</a></td>
+            <td></td>
           </tr>
           <tr>
-            <td>Maintain an active spell</td>
-            <td>If the spell allows free-action maintenance.</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h3>Simple Actions</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Example</th>
-            <th>Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Speak (6 to 10 words)</td>
-            <td>A longer sentence.</td>
+            <td></td>
+            <td>Unstring a bow</td>
+            <td>String a bow for use</td>
           </tr>
           <tr>
-            <td>Move action</td>
-            <td>Take a move action</td>
+            <td></td>
+            <td>Dismount a horse</td>
+            <td>Mount a horse</td>
           </tr>
           <tr>
-            <td>Draw or sheathe (medium or large weapon)</td>
-            <td>Draw or put away a medium or large weapon.</td>
-          </tr>
-          <tr>
-            <td>Reload a small ranged weapon</td>
-            <td>Nock an arrow, ready a thrown weapon, etc.</td>
-          </tr>
-          <tr>
-            <td>Move</td>
-            <td>See <a href="./movement.html#move-action">Move Action</a>.</td>
-          </tr>
-          <tr>
-            <td>Stand up from prone</td>
-            <td>Provokes nothing by default.</td>
-          </tr>
-          <tr>
-            <td>Apply Guard to an ally</td>
-            <td>See <a href="#maneuvers">Maneuvers: Guard</a>.</td>
-          </tr>
-          <tr>
+            <td></td>
+            <td></td>
             <td>Initiate or continue a Grapple</td>
-            <td>See <a href="#grappling">Grappling</a>.</td>
           </tr>
           <tr>
-            <td>Activate a Simple Action ability</td>
-            <td>School Techniques labelled Simple Action.</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h3>Complex Actions</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Example</th>
-            <th>Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Speak (11 or more words)</td>
-            <td>This is essentially using a skill.</td>
+            <td></td>
+            <td></td>
+            <td>Make an attack (melee or ranged)</td>
           </tr>
           <tr>
-            <td>Attack with a weapon</td>
-            <td>One attack roll with a weapon already in hand.</td>
-          </tr>
-          <tr>
-            <td>Cast a Spell</td>
-            <td>Unless the spell explicitly says otherwise</td>
-          </tr>
-          <tr>
-            <td>Perform a Maneuver</td>
-            <td>Most Maneuvers in the <a href="#maneuvers">Maneuvers</a> section are Complex.</td>
-          </tr>
-          <tr>
-            <td>Full Attack (Throw a Spear)</td>
-            <td>Spears may be thrown as a Complex Action while in Full Attack Stance.</td>
-          </tr>
-          <tr>
-            <td>Using a skill</td>
-            <td>For example a Medicine Skill roll to stabilise or heal an ally.</td>
-          </tr>
-          <tr>
-            <td>Activate a Complex Action ability</td>
-            <td>School Techniques labelled Complex Action.</td>
+            <td></td>
+            <td></td>
+            <td>Skill Use (any non-Weapon skill)</td>
           </tr>
         </tbody>
       </table>
