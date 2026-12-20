@@ -31,18 +31,18 @@
         <tbody>
           <tr>
             <th>Strategy</th>
-            <th>Attack dice</th>
-            <th>Defend dice</th>
+            <th>Attack TR</th>
+            <th>Defend TR</th>
           </tr>
           <tr>
             <td>Attack</td>
-            <td>+1</td>
-            <td>-1</td>
+            <td>-5 TR</td>
+            <td>+5 TR</td>
           </tr>
           <tr>
             <td>Defend</td>
-            <td>-1</td>
-            <td>+1</td>
+            <td>+5 TR</td>
+            <td>-5 TR</td>
           </tr>
           <tr>
             <td>Probe</td>
@@ -52,41 +52,62 @@
       </table>
 
       <h3>Ring Effects</h3>
-      <p>The ring you pick for attack gives its Attack effect. The ring you pick for defend gives its Defend effect. These are first ideas and can change.</p>
+      <p>The ring you pick for attack gives its Attack effect. The ring you pick for defend gives its Defend effect. These effects are small. A shugenja with an Affinity for the ring uses the Affinity effect in place of the Attack effect or Defend effect. A Tensai (a shugenja of rare talent) uses the Tensai effect. The Tensai effect is the strongest. These are first ideas and can change.</p>
       <table>
         <tbody>
           <tr>
             <th>Ring</th>
             <th>Attack</th>
             <th>Defend</th>
+            <th>Affinity</th>
+            <th>Tensai</th>
           </tr>
           <tr>
             <td>Air</td>
-            <td>Fast strike. The opponent cannot use Void to react to it.</td>
-            <td>Turn the spell aside. Gain extra defend dice against the first strike.</td>
+            <td>+1 to attack. Fast strike. You win ties.</td>
+            <td>+1 to defend. Turn the spell aside. The first strike against you misses.</td>
+            <td>Strike first. You win ties and your hit inflicts 1 extra point.</td>
+            <td>Become the wind. You win ties and a hit against you inflicts 1 less point.</td>
           </tr>
           <tr>
             <td>Earth</td>
-            <td>Heavy strike. Your hits are harder to reduce.</td>
-            <td>Stand firm. Ignore the first hit that you take.</td>
+            <td>+1 to attack. Heavy strike. The opponent cannot reduce your points.</td>
+            <td>+1 to defend. Stand firm. Ignore the first hit that you take.</td>
+            <td>Crushing strike. Your hit inflicts 1 extra point and cannot be reduced.</td>
+            <td>Mountain stance. Ignore the first 2 hits that you take.</td>
           </tr>
           <tr>
             <td>Fire</td>
-            <td>Burning strike. Extra damage on a high roll.</td>
-            <td>Burn the spell away. Your opponent loses a die when they hit you.</td>
+            <td>+1 to attack. Burning strike. A roll 10 or more above the opponent's defense inflicts 1 extra point.</td>
+            <td>+1 to defend. Burn the spell away. The opponent loses 1 die next round when they hit you.</td>
+            <td>Consuming flame. Every hit inflicts 1 extra point and the opponent loses 1 die next round.</td>
+            <td>Wall of flame. A hit against you inflicts 1 point on the attacker.</td>
           </tr>
           <tr>
             <td>Water</td>
-            <td>Flowing strike. Learn your opponent's next strategy.</td>
-            <td>Flow around the spell. Take less damage from a strong hit.</td>
+            <td>+1 to attack. Flowing strike. Learn the opponent's next strategy.</td>
+            <td>+1 to defend. Flow around the spell. A hit against you inflicts 1 less point.</td>
+            <td>Read the current. Learn the opponent's next strategy and rings before you pick yours.</td>
+            <td>Return the flow. Send the first hit against you back as a hit on the attacker.</td>
           </tr>
           <tr>
             <td>Void</td>
-            <td>Pierce. Your strike ignores the opponent's ring effect.</td>
-            <td>Empty mind. Cancel the opponent's ring effect.</td>
+            <td>+1 to attack. Pierce. Your strike ignores the opponent's ring effect.</td>
+            <td>+1 to defend. Empty mind. Cancel the opponent's ring effect.</td>
+            <td>Pierce all. Your strike ignores the opponent's ring effect and Affinity effect.</td>
+            <td>Empty all. Cancel the opponent's ring effect, Affinity effect and Tensai effect.</td>
           </tr>
         </tbody>
       </table>
+
+      <h3>Engage</h3>
+      <p>After both shugenja reveal their choices, they engage. Both roll their attack dice and defend dice at the same time.</p>
+      <ol>
+        <li>Compare your attack roll to the opponent's defend roll. The opponent does the same.</li>
+        <li>A shugenja whose attack roll beats the opponent's defend roll inflicts 2 points.</li>
+        <li>Add 1 point if the ring used for that attack is an Affinity. Subtract 1 point if it is a Deficiency.</li>
+        <li>Both attacks can hit in the same engage.</li>
+      </ol>
 
       <h2>Withdraw Phase</h2>
       <p>After each Battle phase, each shugenja can withdraw. A shugenja who withdraws loses the contest. If neither shugenja withdraws and neither has 10 points, a new Battle phase starts.</p>
