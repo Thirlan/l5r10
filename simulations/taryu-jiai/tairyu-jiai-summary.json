@@ -1,0 +1,1111 @@
+{
+  "runs": 10000,
+  "roster": [
+    {
+      "id": "Crab-Earth",
+      "clan": "Crab",
+      "school": "Kuni",
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "rings": {
+        "Air": 2,
+        "Earth": 4,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 1,
+      "ishiken": false
+    },
+    {
+      "id": "Crane-Air",
+      "clan": "Crane",
+      "school": "Asahina",
+      "affinity": "Air",
+      "deficiency": "Fire",
+      "rings": {
+        "Air": 4,
+        "Earth": 3,
+        "Fire": 2,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 3,
+      "ishiken": false
+    },
+    {
+      "id": "Dragon-Fire",
+      "clan": "Dragon",
+      "school": "Agasha",
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 4,
+        "Water": 2,
+        "Void": 3
+      },
+      "stealth": 0,
+      "ishiken": false
+    },
+    {
+      "id": "Lion-Water",
+      "clan": "Lion",
+      "school": "Kitsu",
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 2,
+        "Water": 4,
+        "Void": 3
+      },
+      "stealth": 2,
+      "ishiken": false
+    },
+    {
+      "id": "Scorpion-Air",
+      "clan": "Scorpion",
+      "school": "Soshi",
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "rings": {
+        "Air": 4,
+        "Earth": 2,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 2,
+      "ishiken": false
+    },
+    {
+      "id": "Unicorn-Water",
+      "clan": "Unicorn",
+      "school": "Iuchi",
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 2,
+        "Water": 4,
+        "Void": 3
+      },
+      "stealth": 0,
+      "ishiken": false
+    },
+    {
+      "id": "Centipede-Air",
+      "clan": "Centipede",
+      "school": "Moshi",
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "rings": {
+        "Air": 4,
+        "Earth": 2,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 1,
+      "ishiken": false
+    },
+    {
+      "id": "Dragonfly-Water",
+      "clan": "Dragonfly",
+      "school": "Tonbo",
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 2,
+        "Water": 4,
+        "Void": 3
+      },
+      "stealth": 2,
+      "ishiken": false
+    },
+    {
+      "id": "Fox-Earth",
+      "clan": "Fox",
+      "school": "Kitsune",
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "rings": {
+        "Air": 2,
+        "Earth": 4,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 0,
+      "ishiken": false
+    },
+    {
+      "id": "Mantis-Water",
+      "clan": "Mantis",
+      "school": "Yoritomo",
+      "affinity": "Water",
+      "deficiency": "Earth",
+      "rings": {
+        "Air": 3,
+        "Earth": 2,
+        "Fire": 3,
+        "Water": 4,
+        "Void": 3
+      },
+      "stealth": 1,
+      "ishiken": false
+    },
+    {
+      "id": "Imperial-Fire",
+      "clan": "Imperial",
+      "school": "Seppun",
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 4,
+        "Water": 2,
+        "Void": 3
+      },
+      "stealth": 1,
+      "ishiken": false
+    },
+    {
+      "id": "Phoenix-Air",
+      "clan": "Phoenix",
+      "school": "Isawa",
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "rings": {
+        "Air": 4,
+        "Earth": 2,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 0,
+      "ishiken": false
+    },
+    {
+      "id": "Phoenix-Earth",
+      "clan": "Phoenix",
+      "school": "Isawa",
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "rings": {
+        "Air": 2,
+        "Earth": 4,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 3
+      },
+      "stealth": 3,
+      "ishiken": false
+    },
+    {
+      "id": "Phoenix-Fire",
+      "clan": "Phoenix",
+      "school": "Isawa",
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 4,
+        "Water": 2,
+        "Void": 3
+      },
+      "stealth": 0,
+      "ishiken": false
+    },
+    {
+      "id": "Phoenix-Water",
+      "clan": "Phoenix",
+      "school": "Isawa",
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 2,
+        "Water": 4,
+        "Void": 3
+      },
+      "stealth": 3,
+      "ishiken": false
+    },
+    {
+      "id": "Phoenix-Void",
+      "clan": "Phoenix",
+      "school": "Isawa",
+      "affinity": "Void",
+      "deficiency": null,
+      "rings": {
+        "Air": 3,
+        "Earth": 3,
+        "Fire": 3,
+        "Water": 3,
+        "Void": 4
+      },
+      "stealth": 0,
+      "ishiken": true
+    }
+  ],
+  "strategies": [
+    {
+      "id": "Crab-Earth",
+      "Air": 2,
+      "Earth": 4,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "stealth": 1,
+      "record": {
+        "wins": 513,
+        "draws": 252,
+        "losses": 495
+      },
+      "optimalActions": [
+        {
+          "action": "Earth/Earth/Empower Attack/A2D1/R0/AirN",
+          "tries": 65,
+          "reward": 52.5,
+          "rate": 0.8076923076923077,
+          "confidence": 0.6958514363490639
+        },
+        {
+          "action": "Fire/Earth/Empower Attack/A3D0/R0/AirN",
+          "tries": 63,
+          "reward": 49.5,
+          "rate": 0.7857142857142857,
+          "confidence": 0.6695624616539432
+        },
+        {
+          "action": "Earth/Earth/Probe/A1D2/R0/AirN",
+          "tries": 57,
+          "reward": 45,
+          "rate": 0.7894736842105263,
+          "confidence": 0.6671363132153347
+        },
+        {
+          "action": "Earth/Earth/Empower Attack/A3D0/R0/AirN",
+          "tries": 54,
+          "reward": 42.5,
+          "rate": 0.7870370370370371,
+          "confidence": 0.6607567363028038
+        },
+        {
+          "action": "Earth/Water/Empower Defense/A0D3/R0/AirN",
+          "tries": 52,
+          "reward": 41,
+          "rate": 0.7884615384615384,
+          "confidence": 0.6596763486408991
+        }
+      ]
+    },
+    {
+      "id": "Crane-Air",
+      "Air": 4,
+      "Earth": 3,
+      "Fire": 2,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Air",
+      "deficiency": "Fire",
+      "stealth": 3,
+      "record": {
+        "wins": 538,
+        "draws": 298,
+        "losses": 424
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Earth/Empower Attack/A1D2/R0/AirY",
+          "tries": 101,
+          "reward": 88,
+          "rate": 0.8712871287128713,
+          "confidence": 0.7921513093907918
+        },
+        {
+          "action": "Air/Air/Empower Attack/A1D2/R0/AirY",
+          "tries": 79,
+          "reward": 67.5,
+          "rate": 0.8544303797468354,
+          "confidence": 0.7602901765664173
+        },
+        {
+          "action": "Earth/Air/Empower Attack/A3D0/R0/AirY",
+          "tries": 67,
+          "reward": 56,
+          "rate": 0.835820895522388,
+          "confidence": 0.729445140075989
+        },
+        {
+          "action": "Air/Air/Empower Attack/A3D0/R0/AirN",
+          "tries": 56,
+          "reward": 46,
+          "rate": 0.8214285714285714,
+          "confidence": 0.7015856902425105
+        },
+        {
+          "action": "Air/Water/Probe/A1D2/R0/AirY",
+          "tries": 52,
+          "reward": 41.5,
+          "rate": 0.7980769230769231,
+          "confidence": 0.6703012868344781
+        }
+      ]
+    },
+    {
+      "id": "Dragon-Fire",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 4,
+      "Water": 2,
+      "Void": 3,
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "stealth": 0,
+      "record": {
+        "wins": 471,
+        "draws": 318,
+        "losses": 469
+      },
+      "optimalActions": [
+        {
+          "action": "Fire/Earth/Empower Attack/A2D1/R0/AirN",
+          "tries": 71,
+          "reward": 57.5,
+          "rate": 0.8098591549295775,
+          "confidence": 0.703637514503022
+        },
+        {
+          "action": "Fire/Air/Probe/A2D1/R0/AirY",
+          "tries": 46,
+          "reward": 35.5,
+          "rate": 0.7717391304347826,
+          "confidence": 0.6324042719537565
+        },
+        {
+          "action": "Fire/Fire/Empower Attack/A0D3/R0/AirN",
+          "tries": 45,
+          "reward": 34.5,
+          "rate": 0.7666666666666667,
+          "confidence": 0.6252334822682277
+        },
+        {
+          "action": "Fire/Air/Empower Attack/A0D3/R0/AirY",
+          "tries": 42,
+          "reward": 32,
+          "rate": 0.7619047619047619,
+          "confidence": 0.6147216491768112
+        },
+        {
+          "action": "Fire/Air/Empower Attack/A0D3/R0/AirN",
+          "tries": 36,
+          "reward": 26,
+          "rate": 0.7222222222222222,
+          "confidence": 0.5600719978365485
+        }
+      ]
+    },
+    {
+      "id": "Lion-Water",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 2,
+      "Water": 4,
+      "Void": 3,
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "stealth": 2,
+      "record": {
+        "wins": 455,
+        "draws": 279,
+        "losses": 514
+      },
+      "optimalActions": [
+        {
+          "action": "Water/Air/Empower Defense/A1D2/R0/AirY",
+          "tries": 63,
+          "reward": 49.5,
+          "rate": 0.7857142857142857,
+          "confidence": 0.6695624616539432
+        },
+        {
+          "action": "Earth/Air/Empower Defense/A2D1/R0/AirN",
+          "tries": 56,
+          "reward": 43.5,
+          "rate": 0.7767857142857143,
+          "confidence": 0.652028024712886
+        },
+        {
+          "action": "Water/Air/Empower Attack/A0D3/R0/AirY",
+          "tries": 56,
+          "reward": 43.5,
+          "rate": 0.7767857142857143,
+          "confidence": 0.652028024712886
+        },
+        {
+          "action": "Earth/Water/Probe/A2D1/R0/AirN",
+          "tries": 54,
+          "reward": 41.5,
+          "rate": 0.7685185185185185,
+          "confidence": 0.6405334387672229
+        },
+        {
+          "action": "Water/Water/Reposition/A0D3/R-1/AirN",
+          "tries": 53,
+          "reward": 40,
+          "rate": 0.7547169811320755,
+          "confidence": 0.6243318493782993
+        }
+      ]
+    },
+    {
+      "id": "Scorpion-Air",
+      "Air": 4,
+      "Earth": 2,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "stealth": 2,
+      "record": {
+        "wins": 478,
+        "draws": 323,
+        "losses": 447
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Air/Empower Attack/A1D2/R0/AirN",
+          "tries": 51,
+          "reward": 40.5,
+          "rate": 0.7941176470588235,
+          "confidence": 0.664532798155945
+        },
+        {
+          "action": "Air/Air/Probe/A0D3/R0/AirY",
+          "tries": 45,
+          "reward": 35.5,
+          "rate": 0.7888888888888889,
+          "confidence": 0.6494804801354699
+        },
+        {
+          "action": "Air/Water/Empower Defense/A1D2/R0/AirN",
+          "tries": 13,
+          "reward": 11.5,
+          "rate": 0.8846153846153846,
+          "confidence": 0.6208742567206438
+        },
+        {
+          "action": "Air/Fire/Probe/A0D3/R0/AirN",
+          "tries": 36,
+          "reward": 27.5,
+          "rate": 0.7638888888888888,
+          "confidence": 0.6041373984357284
+        },
+        {
+          "action": "Air/Fire/Reposition/A3D0/R1/AirY",
+          "tries": 46,
+          "reward": 33.5,
+          "rate": 0.7282608695652174,
+          "confidence": 0.5859169524516873
+        }
+      ]
+    },
+    {
+      "id": "Unicorn-Water",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 2,
+      "Water": 4,
+      "Void": 3,
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "stealth": 0,
+      "record": {
+        "wins": 433,
+        "draws": 263,
+        "losses": 552
+      },
+      "optimalActions": [
+        {
+          "action": "Water/Air/Empower Defense/A0D3/R0/AirY",
+          "tries": 75,
+          "reward": 58,
+          "rate": 0.7733333333333333,
+          "confidence": 0.6666425143266057
+        },
+        {
+          "action": "Air/Water/Empower Attack/A1D2/R0/AirY",
+          "tries": 47,
+          "reward": 35,
+          "rate": 0.7446808510638298,
+          "confidence": 0.604915508600796
+        },
+        {
+          "action": "Air/Water/Empower Attack/A3D0/R0/AirY",
+          "tries": 12,
+          "reward": 10.5,
+          "rate": 0.875,
+          "confidence": 0.5975328592090753
+        },
+        {
+          "action": "Water/Air/Empower Attack/A3D0/R0/AirN",
+          "tries": 44,
+          "reward": 32.5,
+          "rate": 0.7386363636363636,
+          "confidence": 0.5935020778808953
+        },
+        {
+          "action": "Air/Water/Empower Defense/A0D3/R0/AirN",
+          "tries": 46,
+          "reward": 33.5,
+          "rate": 0.7282608695652174,
+          "confidence": 0.5859169524516873
+        }
+      ]
+    },
+    {
+      "id": "Centipede-Air",
+      "Air": 4,
+      "Earth": 2,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "stealth": 1,
+      "record": {
+        "wins": 503,
+        "draws": 302,
+        "losses": 443
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Air/Empower Attack/A2D1/R0/AirY",
+          "tries": 55,
+          "reward": 44,
+          "rate": 0.8,
+          "confidence": 0.6763486849309408
+        },
+        {
+          "action": "Air/Water/Empower Defense/A3D0/R0/AirY",
+          "tries": 47,
+          "reward": 36.5,
+          "rate": 0.776595744680851,
+          "confidence": 0.639308449411454
+        },
+        {
+          "action": "Air/Water/Empower Defense/A2D1/R0/AirN",
+          "tries": 44,
+          "reward": 34,
+          "rate": 0.7727272727272727,
+          "confidence": 0.6300735713298432
+        },
+        {
+          "action": "Air/Water/Empower Attack/A2D1/R0/AirY",
+          "tries": 47,
+          "reward": 35.5,
+          "rate": 0.7553191489361702,
+          "confidence": 0.6162915815339228
+        },
+        {
+          "action": "Water/Air/Reposition/A1D2/R1/AirN",
+          "tries": 40,
+          "reward": 30.5,
+          "rate": 0.7625,
+          "confidence": 0.6114465271532298
+        }
+      ]
+    },
+    {
+      "id": "Dragonfly-Water",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 2,
+      "Water": 4,
+      "Void": 3,
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "stealth": 2,
+      "record": {
+        "wins": 415,
+        "draws": 260,
+        "losses": 573
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Water/Empower Defense/A1D2/R0/AirN",
+          "tries": 84,
+          "reward": 67,
+          "rate": 0.7976190476190477,
+          "confidence": 0.699579885984624
+        },
+        {
+          "action": "Water/Earth/Empower Defense/A0D3/R0/AirN",
+          "tries": 62,
+          "reward": 48,
+          "rate": 0.7741935483870968,
+          "confidence": 0.6559414245921728
+        },
+        {
+          "action": "Air/Water/Empower Defense/A2D1/R0/AirY",
+          "tries": 58,
+          "reward": 43,
+          "rate": 0.7413793103448276,
+          "confidence": 0.616223691866412
+        },
+        {
+          "action": "Air/Water/Probe/A1D2/R0/AirN",
+          "tries": 45,
+          "reward": 33.5,
+          "rate": 0.7444444444444445,
+          "confidence": 0.6013897702152721
+        },
+        {
+          "action": "Air/Water/Empower Defense/A0D3/R0/AirN",
+          "tries": 44,
+          "reward": 31,
+          "rate": 0.7045454545454546,
+          "confidence": 0.5577952061434273
+        }
+      ]
+    },
+    {
+      "id": "Fox-Earth",
+      "Air": 2,
+      "Earth": 4,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "stealth": 0,
+      "record": {
+        "wins": 525,
+        "draws": 218,
+        "losses": 505
+      },
+      "optimalActions": [
+        {
+          "action": "Earth/Earth/Empower Attack/A3D0/R0/AirN",
+          "tries": 93,
+          "reward": 78.5,
+          "rate": 0.8440860215053764,
+          "confidence": 0.7569046928235194
+        },
+        {
+          "action": "Earth/Fire/Empower Defense/A2D1/R0/AirN",
+          "tries": 20,
+          "reward": 18.5,
+          "rate": 0.925,
+          "confidence": 0.730551627690361
+        },
+        {
+          "action": "Earth/Fire/Empower Attack/A2D1/R0/AirN",
+          "tries": 60,
+          "reward": 48,
+          "rate": 0.8,
+          "confidence": 0.6821795390818299
+        },
+        {
+          "action": "Earth/Earth/Empower Attack/A0D3/R0/AirN",
+          "tries": 57,
+          "reward": 45,
+          "rate": 0.7894736842105263,
+          "confidence": 0.6671363132153347
+        },
+        {
+          "action": "Earth/Fire/Empower Attack/A1D2/R0/AirN",
+          "tries": 52,
+          "reward": 41,
+          "rate": 0.7884615384615384,
+          "confidence": 0.6596763486408991
+        }
+      ]
+    },
+    {
+      "id": "Mantis-Water",
+      "Air": 3,
+      "Earth": 2,
+      "Fire": 3,
+      "Water": 4,
+      "Void": 3,
+      "affinity": "Water",
+      "deficiency": "Earth",
+      "stealth": 1,
+      "record": {
+        "wins": 395,
+        "draws": 279,
+        "losses": 574
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Water/Empower Attack/A3D0/R0/AirY",
+          "tries": 54,
+          "reward": 40,
+          "rate": 0.7407407407407407,
+          "confidence": 0.610688551197827
+        },
+        {
+          "action": "Water/Air/Empower Defense/A0D3/R0/AirN",
+          "tries": 57,
+          "reward": 41.5,
+          "rate": 0.7280701754385965,
+          "confidence": 0.6009385610333169
+        },
+        {
+          "action": "Fire/Water/Empower Defense/A2D1/R0/AirN",
+          "tries": 54,
+          "reward": 39.5,
+          "rate": 0.7314814814814815,
+          "confidence": 0.6008619541862202
+        },
+        {
+          "action": "Water/Air/Empower Defense/A2D1/R0/AirY",
+          "tries": 40,
+          "reward": 29.5,
+          "rate": 0.7375,
+          "confidence": 0.5847927970326366
+        },
+        {
+          "action": "Water/Earth/Empower Attack/A3D0/R0/AirN",
+          "tries": 38,
+          "reward": 27.5,
+          "rate": 0.7236842105263158,
+          "confidence": 0.566102661795212
+        }
+      ]
+    },
+    {
+      "id": "Imperial-Fire",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 4,
+      "Water": 2,
+      "Void": 3,
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "stealth": 1,
+      "record": {
+        "wins": 530,
+        "draws": 306,
+        "losses": 412
+      },
+      "optimalActions": [
+        {
+          "action": "Fire/Air/Reposition/A3D0/R1/AirN",
+          "tries": 54,
+          "reward": 43,
+          "rate": 0.7962962962962963,
+          "confidence": 0.6709743827734083
+        },
+        {
+          "action": "Fire/Fire/Empower Attack/A3D0/R0/AirN",
+          "tries": 41,
+          "reward": 32.5,
+          "rate": 0.7926829268292683,
+          "confidence": 0.6463340902389636
+        },
+        {
+          "action": "Fire/Fire/Probe/A3D0/R0/AirN",
+          "tries": 40,
+          "reward": 31.5,
+          "rate": 0.7875,
+          "confidence": 0.6386226239809932
+        },
+        {
+          "action": "Fire/Earth/Empower Attack/A2D1/R0/AirN",
+          "tries": 37,
+          "reward": 29,
+          "rate": 0.7837837837837838,
+          "confidence": 0.6280453872612309
+        },
+        {
+          "action": "Fire/Earth/Empower Attack/A0D3/R0/AirN",
+          "tries": 36,
+          "reward": 27.5,
+          "rate": 0.7638888888888888,
+          "confidence": 0.6041373984357284
+        }
+      ]
+    },
+    {
+      "id": "Phoenix-Air",
+      "Air": 4,
+      "Earth": 2,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Air",
+      "deficiency": "Earth",
+      "stealth": 0,
+      "record": {
+        "wins": 479,
+        "draws": 320,
+        "losses": 449
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Water/Empower Defense/A2D1/R0/AirY",
+          "tries": 51,
+          "reward": 40,
+          "rate": 0.7843137254901961,
+          "confidence": 0.6537337712118704
+        },
+        {
+          "action": "Air/Water/Reposition/A0D3/R-1/AirY",
+          "tries": 19,
+          "reward": 16,
+          "rate": 0.8421052631578947,
+          "confidence": 0.6243407235682331
+        },
+        {
+          "action": "Air/Air/Probe/A3D0/R0/AirY",
+          "tries": 43,
+          "reward": 32.5,
+          "rate": 0.7558139534883721,
+          "confidence": 0.6100288064660471
+        },
+        {
+          "action": "Air/Air/Empower Attack/A3D0/R0/AirN",
+          "tries": 43,
+          "reward": 32.5,
+          "rate": 0.7558139534883721,
+          "confidence": 0.6100288064660471
+        },
+        {
+          "action": "Air/Fire/Empower Attack/A0D3/R0/AirY",
+          "tries": 46,
+          "reward": 34.5,
+          "rate": 0.75,
+          "confidence": 0.6089808865964466
+        }
+      ]
+    },
+    {
+      "id": "Phoenix-Earth",
+      "Air": 2,
+      "Earth": 4,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 3,
+      "affinity": "Earth",
+      "deficiency": "Air",
+      "stealth": 3,
+      "record": {
+        "wins": 516,
+        "draws": 255,
+        "losses": 477
+      },
+      "optimalActions": [
+        {
+          "action": "Earth/Water/Empower Attack/A2D1/R0/AirN",
+          "tries": 57,
+          "reward": 47,
+          "rate": 0.8245614035087719,
+          "confidence": 0.7063240094940684
+        },
+        {
+          "action": "Earth/Water/Empower Attack/A1D2/R0/AirN",
+          "tries": 55,
+          "reward": 44.5,
+          "rate": 0.8090909090909091,
+          "confidence": 0.6864824689419431
+        },
+        {
+          "action": "Water/Earth/Empower Attack/A0D3/R0/AirN",
+          "tries": 59,
+          "reward": 47,
+          "rate": 0.7966101694915254,
+          "confidence": 0.6773174503671768
+        },
+        {
+          "action": "Fire/Earth/Empower Defense/A3D0/R0/AirN",
+          "tries": 51,
+          "reward": 40.5,
+          "rate": 0.7941176470588235,
+          "confidence": 0.664532798155945
+        },
+        {
+          "action": "Air/Earth/Empower Defense/A0D3/R0/AirY",
+          "tries": 44,
+          "reward": 34,
+          "rate": 0.7727272727272727,
+          "confidence": 0.6300735713298432
+        }
+      ]
+    },
+    {
+      "id": "Phoenix-Fire",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 4,
+      "Water": 2,
+      "Void": 3,
+      "affinity": "Fire",
+      "deficiency": "Water",
+      "stealth": 0,
+      "record": {
+        "wins": 485,
+        "draws": 348,
+        "losses": 415
+      },
+      "optimalActions": [
+        {
+          "action": "Fire/Fire/Empower Attack/A2D1/R0/AirN",
+          "tries": 47,
+          "reward": 37.5,
+          "rate": 0.7978723404255319,
+          "confidence": 0.6627048449825697
+        },
+        {
+          "action": "Fire/Air/Probe/A3D0/R0/AirY",
+          "tries": 51,
+          "reward": 40,
+          "rate": 0.7843137254901961,
+          "confidence": 0.6537337712118704
+        },
+        {
+          "action": "Fire/Air/Empower Attack/A3D0/R0/AirY",
+          "tries": 43,
+          "reward": 34,
+          "rate": 0.7906976744186046,
+          "confidence": 0.6479406820576337
+        },
+        {
+          "action": "Fire/Air/Empower Attack/A2D1/R0/AirY",
+          "tries": 46,
+          "reward": 36,
+          "rate": 0.782608695652174,
+          "confidence": 0.6442603416081054
+        },
+        {
+          "action": "Fire/Earth/Probe/A1D2/R0/AirN",
+          "tries": 41,
+          "reward": 32,
+          "rate": 0.7804878048780488,
+          "confidence": 0.6329469790176472
+        }
+      ]
+    },
+    {
+      "id": "Phoenix-Water",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 2,
+      "Water": 4,
+      "Void": 3,
+      "affinity": "Water",
+      "deficiency": "Fire",
+      "stealth": 3,
+      "record": {
+        "wins": 462,
+        "draws": 253,
+        "losses": 532
+      },
+      "optimalActions": [
+        {
+          "action": "Water/Water/Empower Attack/A2D1/R0/AirN",
+          "tries": 116,
+          "reward": 96.5,
+          "rate": 0.8318965517241379,
+          "confidence": 0.753463563505836
+        },
+        {
+          "action": "Water/Water/Empower Attack/A1D2/R0/AirN",
+          "tries": 60,
+          "reward": 47,
+          "rate": 0.7833333333333333,
+          "confidence": 0.6637973165265748
+        },
+        {
+          "action": "Water/Air/Empower Attack/A3D0/R0/AirY",
+          "tries": 48,
+          "reward": 36.5,
+          "rate": 0.7604166666666666,
+          "confidence": 0.6233368820552646
+        },
+        {
+          "action": "Water/Air/Empower Attack/A0D3/R0/AirN",
+          "tries": 44,
+          "reward": 32,
+          "rate": 0.7272727272727273,
+          "confidence": 0.581508453144907
+        },
+        {
+          "action": "Air/Water/Empower Attack/A1D2/R0/AirY",
+          "tries": 37,
+          "reward": 26.5,
+          "rate": 0.7162162162162162,
+          "confidence": 0.5561233713405085
+        }
+      ]
+    },
+    {
+      "id": "Phoenix-Void",
+      "Air": 3,
+      "Earth": 3,
+      "Fire": 3,
+      "Water": 3,
+      "Void": 4,
+      "affinity": "Void",
+      "deficiency": null,
+      "stealth": 0,
+      "record": {
+        "wins": 518,
+        "draws": 294,
+        "losses": 435
+      },
+      "optimalActions": [
+        {
+          "action": "Air/Earth/Reposition/A1D2/R1/AirN",
+          "tries": 10,
+          "reward": 10,
+          "rate": 1,
+          "confidence": 0.7224598312333834
+        },
+        {
+          "action": "Void/Air/Empower Attack/A0D3/R0/AirN",
+          "tries": 23,
+          "reward": 20,
+          "rate": 0.8695652173913043,
+          "confidence": 0.678721020269818
+        },
+        {
+          "action": "Earth/Air/Empower Defense/A1D2/R0/AirN",
+          "tries": 24,
+          "reward": 20.5,
+          "rate": 0.8541666666666666,
+          "confidence": 0.6653850807061235
+        },
+        {
+          "action": "Void/Water/Empower Attack/A1D2/R0/AirN",
+          "tries": 24,
+          "reward": 20.5,
+          "rate": 0.8541666666666666,
+          "confidence": 0.6653850807061235
+        },
+        {
+          "action": "Void/Void/Probe/A3D0/R0/AirN",
+          "tries": 21,
+          "reward": 18,
+          "rate": 0.8571428571428571,
+          "confidence": 0.6536350585077049
+        }
+      ]
+    }
+  ]
+}
