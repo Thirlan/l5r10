@@ -210,6 +210,22 @@ footer {
     font-style: italic;
 }
 
+.copyright-notice {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 0.85em;
+    font-style: normal;
+}
+
+.copyright-notice p {
+    margin: 0.5em 0;
+}
+
+.copyright-notice a {
+    color: #FFD700;
+    text-decoration: underline;
+}
+
 /* Responsive design for mobile */
 @media (max-width: 768px) {
     main {
